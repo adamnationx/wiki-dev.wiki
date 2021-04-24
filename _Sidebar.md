@@ -13,7 +13,7 @@
 * [Database](https://github.com/adamnationx/wiki-dev/wiki/Database)
     * [MSSQL](https://github.com/adamnationx/wiki-dev/wiki/MSSQL)
 * [APM](https://github.com/adamnationx/wiki-dev/wiki/APM)
-* [CI/CD](https://github.com/adamnationx/wiki-dev/wiki/CICD)
+* [CI/CD](https://github.com/adamnationx/wiki-dev/wiki/CI-CD)
 * [Dev Tools](https://github.com/adamnationx/wiki-dev/wiki/Dev-Tools)
     * [VS Code](https://github.com/adamnationx/wiki-dev/wiki/VS-Code)
     * [LINQPad](https://github.com/adamnationx/wiki-dev/wiki/LINQPad)
