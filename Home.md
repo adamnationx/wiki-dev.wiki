@@ -1,1 +1,1 @@
-Welcome to the wiki-dev wiki!
+A collection of dev links and notes.
