@@ -1,5 +1,5 @@
 * [.NET](https://github.com/adamnationx/wiki-dev/wiki/.NET)
-    * [C#](https://github.com/adamnationx/wiki-dev/wiki/c-sharp)
+    * [C#](https://github.com/adamnationx/wiki-dev/wiki/C%23)
     * [Core](https://github.com/adamnationx/wiki-dev/wiki/dotnet-core)
         * [ASP.NET Core](https://github.com/adamnationx/wiki-dev/wiki/aspnet-core)
     * [MSBuild](https://github.com/adamnationx/wiki-dev/wiki/MSBuild)
