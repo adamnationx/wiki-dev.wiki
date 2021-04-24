@@ -1,5 +1,5 @@
-* .NET
-    * C#
+* [.NET](https://github.com/adamnationx/wiki-dev/wiki/.NET)
+    * [C#]
     * Core
         * ASP.NET Core
     * MSBuild
