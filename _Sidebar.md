@@ -17,4 +17,3 @@
 * Dev Tools
     * vscode
     * Linqpad
-    * 
