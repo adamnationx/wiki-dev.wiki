@@ -1,7 +1,7 @@
 * [.NET](https://github.com/adamnationx/wiki-dev/wiki/.NET)
     * [C#](https://github.com/adamnationx/wiki-dev/wiki/C%23)
-    * [Core](https://github.com/adamnationx/wiki-dev/wiki/dotnet-core)
-        * [ASP.NET Core](https://github.com/adamnationx/wiki-dev/wiki/aspnet-core)
+    * [Core](https://github.com/adamnationx/wiki-dev/wiki/.NETCore)
+        * [ASP.NET Core](https://github.com/adamnationx/wiki-dev/wiki/ASPNETCore)
     * [MSBuild](https://github.com/adamnationx/wiki-dev/wiki/MSBuild)
     * [NuGet](https://github.com/adamnationx/wiki-dev/wiki/NuGet)
     * [IIS]
