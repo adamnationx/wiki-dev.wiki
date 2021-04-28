@@ -10,6 +10,7 @@
     * [log4net](https://github.com/adamnationx/wiki-dev/wiki/log4net)
     * [NHibernate](https://github.com/adamnationx/wiki-dev/wiki/NHibernate)
 * [Docker](https://github.com/adamnationx/wiki-dev/wiki/Docker)
+    * [CI](https://github.com/adamnationx/wiki-dev/wiki/Docker-CI)
 * [Database](https://github.com/adamnationx/wiki-dev/wiki/Database)
     * [MSSQL](https://github.com/adamnationx/wiki-dev/wiki/MSSQL)
 * [APM](https://github.com/adamnationx/wiki-dev/wiki/APM)
