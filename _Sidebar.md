@@ -21,3 +21,4 @@
 * [Sys Admin](https://github.com/adamnationx/wiki-dev/wiki/Sys-Admin)
     * [Windows](https://github.com/adamnationx/wiki-dev/wiki/Windows)
     * [Linux](https://github.com/adamnationx/wiki-dev/wiki/Linux)
+    * [SSH](https://github.com/adamnationx/wiki-dev/wiki/SSH)
