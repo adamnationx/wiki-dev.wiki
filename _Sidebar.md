@@ -18,3 +18,6 @@
 * [Dev Tools](https://github.com/adamnationx/wiki-dev/wiki/Dev-Tools)
     * [VS Code](https://github.com/adamnationx/wiki-dev/wiki/VS-Code)
     * [LINQPad](https://github.com/adamnationx/wiki-dev/wiki/LINQPad)
+* [Sys Admin](https://github.com/adamnationx/wiki-dev/wiki/Sys-Admin)
+    * [Windows](https://github.com/adamnationx/wiki-dev/wiki/Windows)
+    * [Linux](https://github.com/adamnationx/wiki-dev/wiki/Linux)
